@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.625rem;
+
+    /* Dark industrial navy theme */
+    --background: 0.98 0 0;
+    --foreground: 0.15 0.01 255;
+    --card: 1 0 0;
+    --card-foreground: 0.15 0.01 255;
+    --popover: 1 0 0;
+    --popover-foreground: 0.15 0.01 255;
+    --primary: 0.45 0.2 235;
+    --primary-foreground: 0.98 0 0;
+    --secondary: 0.94 0.02 255;
+    --secondary-foreground: 0.25 0.04 255;
+    --muted: 0.95 0.01 255;
+    --muted-foreground: 0.48 0.04 255;
+    --accent: 0.93 0.02 255;
+    --accent-foreground: 0.15 0.01 255;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.88 0.02 255;
+    --input: 0.91 0.02 255;
+    --ring: 0.45 0.2 235;
+
+    /* Phase colors */
+    --phase-r: 0.62 0.22 25;
+    --phase-y: 0.82 0.18 90;
+    --phase-b: 0.62 0.2 235;
+    --phase-green: 0.68 0.2 145;
+    --phase-amber: 0.8 0.16 70;
+
+    --chart-1: 0.62 0.2 235;
+    --chart-2: 0.82 0.18 90;
+    --chart-3: 0.68 0.2 145;
+    --chart-4: 0.62 0.22 25;
+    --chart-5: 0.72 0.15 300;
+    --sidebar: 0.97 0.01 255;
+    --sidebar-foreground: 0.15 0.01 255;
+    --sidebar-primary: 0.45 0.2 235;
+    --sidebar-primary-foreground: 0.985 0 0;
+    --sidebar-accent: 0.93 0.02 255;
+    --sidebar-accent-foreground: 0.25 0.04 255;
+    --sidebar-border: 0.88 0.02 255;
+    --sidebar-ring: 0.45 0.2 235;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
